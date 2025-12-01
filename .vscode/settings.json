@@ -1,0 +1,5 @@
+{
+  "python.defaultInterpreterPath": "./myvenv/Scripts/python.exe",
+  "azureFunctions.deploySubpath": "Api",
+  "azureFunctions.scmDoBuildDuringDeployment": true
+}

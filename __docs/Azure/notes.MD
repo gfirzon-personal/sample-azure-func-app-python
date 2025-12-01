@@ -1,0 +1,3 @@
+```sh
+func init . --python
+```
